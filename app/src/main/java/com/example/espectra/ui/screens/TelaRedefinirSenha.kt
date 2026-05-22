@@ -51,6 +51,7 @@ fun TelaRedefinirSenha(
                 //viewModel.email,
                 onValueChange = {
                    // viewModel.email = it
+
                                 }, placeholder = "E-mail")
 
             Spacer(modifier = Modifier.height(32.dp))
